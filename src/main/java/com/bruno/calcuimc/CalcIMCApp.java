@@ -184,4 +184,17 @@ public class CalcIMCApp extends Application {
     public static void main(String[] args) {
         launch(args);
     }
-}
+}PS C:\Users\Public\Workspace\CalcuIMC> git add .gitignore
+PS C:\Users\Public\Workspace\CalcuIMC> git commit -m "Add gitignore"
+On branch main
+nothing to commit, working tree clean
+PS C:\Users\Public\Workspace\CalcuIMC> git push
+fatal: The current branch main has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+git push --set-upstream origin main
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
